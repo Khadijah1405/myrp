@@ -1,0 +1,31 @@
+🏥 MIMIC-IV Diagnosis Prediction - Memory-Optimized Training
+======================================================================
+💻 System Resource Check:
+==================================================
+🖥️  GPU: NVIDIA A100-SXM4-40GB
+   Memory: 39.5 GB
+   Currently allocated: 0.0 GB
+   Currently cached: 0.0 GB
+✅ A100 detected - excellent for this training!
+   Recommended settings: batch_size=4, fp16=True
+🐏 RAM: 1007.2 GB total, 898.4 GB available
+
+🚀 Initializing MIMIC Diagnosis Trainer (Memory Optimized)
+   Model: meta-llama/Llama-2-7b-chat-hf
+   Device: cuda
+   Classes: 101
+🔄 Loading model and tokenizer...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [03:03<03:03, 183.55s/it]Loading checkpoint shards: 100%|██████████| 2/2 [04:04<00:00, 111.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [04:04<00:00, 122.34s/it]
+   Trainable parameters: 39,976,960
+   Total parameters: 6,778,392,576
+   Trainable %: 0.59%
+🎯 Training Options:
+   1. Pilot run (1000 samples, 1 epoch) - Quick test
+   2. Full training (232k samples, 3 epochs) - Production model
+
+Choose training mode (1 or 2): Traceback (most recent call last):
+  File "/home/h2/khsh060f/rp/llamasetup.py", line 373, in <module>
+    main()
+  File "/home/h2/khsh060f/rp/llamasetup.py", line 338, in main
+    choice = input("\nChoose training mode (1 or 2): ").strip()
+EOFError: EOF when reading a line
